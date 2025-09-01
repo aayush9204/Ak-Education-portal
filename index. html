@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AK Education Point (Official Website)</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background: #d6006e;
+      color: #fff;
+      padding: 10px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    /* Navbar */
+    nav {
+      background: #fff;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    nav ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav li { margin: 0; }
+    nav a {
+      display: block;
+      padding: 12px 16px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    nav a:hover { background: #f2f2f2; }
+
+    /* Banner */
+    .banner {
+      width: 100%;
+      height: 150px;
+      background: orange;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    /* Boxes */
+    .boxes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      padding: 20px;
+    }
+    .box {
+      padding: 15px;
+      color: #fff;
+      font-weight: bold;
+      border-radius: 5px;
+      text-align: center;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .red { background: #d32f2f; }
+    .green { background: #388e3c; }
+    .blue { background: #1976d2; }
+    .purple { background: #7b1fa2; }
+    .pink { background: #c2185b; }
+    .orange { background: #f57c00; }
+
+    /* Join Buttons */
+    .join {
+      padding: 12px;
+      margin: 10px 20px;
+      background: #f0f0f0;
+      border-radius: 4px;
+      text-align: center;
+      font-size: 14px;
+    }
+    .join a {
+      background: #007bff;
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .join a:hover { background: #0056b3; }
+
+    /* Content sections */
+    .content {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 20px;
+    }
+    .section {
+      flex: 1;
+      min-width: 300px;
+      background: #f9f9f9;
+      padding: 15px;
+      border-radius: 5px;
+    }
+    .section h2 {
+      margin-top: 0;
+      background: #4a148c;
+      color: #fff;
+      padding: 10px;
+      border-radius: 3px;
+      font-size: 16px;
+    }
+    .section ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .section ul li {
+      padding: 8px 0;
+      border-bottom: 1px solid #ddd;
+      font-size: 14px;
+    }
+    .section ul li:last-child { border-bottom: none; }
+    .section ul li a { text-decoration: none; color: #333; }
+    .section ul li a:hover { color: #007bff; }
+
+    /* Big Paragraph Sections */
+    .big-section {
+      background: #fff8e1;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 5px;
+      line-height: 1.8;
+    }
+    .big-section h2 {
+      margin-top: 0;
+      background: #ff9800;
+      color: #fff;
+      padding: 10px;
+      border-radius: 3px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  🎓 AK Education Point (Official Website)
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">BSEB Update</a></li>
+    <li><a href="#">Latest Update</a></li>
+    <li><a href="#">Admit Card</a></li>
+    <li><a href="#">Result</a></li>
+    <li><a href="#">Scholarship</a></li>
+    <li><a href="#">Model Paper</a></li>
+  </ul>
+</nav>
+
+<div class="banner">
+  📢 यहां अपना Banner / Advertisement लगाइए
+</div>
+
+<div class="boxes">
+  <div class="box red">बिहार बोर्ड अपडेट्स देखें</div>
+  <div class="box green">मैट्रिक परीक्षा 2026 का रजिस्ट्रेशन</div>
+  <div class="box blue">इंटर परीक्षा 2026 का एडमिट कार्ड</div>
+  <div class="box purple">कक्षा 10वीं का PDF डाउनलोड करें</div>
+  <div class="box orange">कक्षा 12वीं का PDF डाउनलोड करें</div>
+  <div class="box pink">मैट्रिक परीक्षा ऑनलाइन फीस जमा करें</div>
+</div>
+
+<div class="join">
+  📱 Join WhatsApp Group <br>
+  <a href="#">Join Now</a>
+</div>
+<div class="join">
+  📢 Join Telegram Channel <br>
+  <a href="#">Join Now</a>
+</div>
+
+<div class="content">
+  <div class="section">
+    <h2>BSEB Update</h2>
+    <ul>
+      <li><a href="#">BSEB Matric Registration Form 2026</a></li>
+      <li><a href="#">Bihar Board Inter Exam 2026 Latest News</a></li>
+      <li><a href="#">Class 9 Registration Notice</a></li>
+      <li><a href="#">Class 12 Students Important Update</a></li>
+    </ul>
+  </div>
+  <div class="section">
+    <h2>Admit Card</h2>
+    <ul>
+      <li><a href="#">Bihar Board Matric Dummy Registration Card 2026</a></li>
+      <li><a href="#">Bihar Board Inter Dummy Registration Card 2026</a></li>
+      <li><a href="#">BSEB Free JEE/NEET Coaching Admit Card 2025</a></li>
+      <li><a href="#">Bihar Police Exam Admit Card 2025</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Big Paragraph Sections -->
+<div class="big-section">
+  <h2>Class 9 Admission & Scholarship</h2>
+  <p>
+    कक्षा 9 के विद्यार्थियों के लिए AK Education Point विशेष एडमिशन और स्कॉलरशिप 
+    प्रोग्राम चलाता है। यहां छात्रों को राज्य स्तर और राष्ट्रीय स्तर की छात्रवृत्ति योजनाओं 
+    की पूरी जानकारी दी जाती है। एडमिशन प्रक्रिया सरल है: फॉर्म भरने के बाद प्रवेश परीक्षा 
+    होगी और मेरिट सूची के आधार पर चयन किया जाएगा। योग्य छात्रों को फीस में रियायत 
+    दी जाएगी, साथ ही टॉप रैंकर्स को फुल स्कॉलरशिप भी उपलब्ध कराई जाएगी। हमारी 
+    फैकल्टी छात्रों की नींव मजबूत करने पर फोकस करती है ताकि आगे बोर्ड परीक्षा और 
+    प्रतियोगी परीक्षाओं में बेहतरीन प्रदर्शन कर सकें।
+  </p>
+</div>
+
+<div class="big-section">
+  <h2>Class 10 Admission & Scholarship</h2>
+  <p>
+    कक्षा 10 के विद्यार्थियों के लिए AK Education Point में विशेष बैच तैयार किए गए हैं। 
+    यहां हर छात्र को परीक्षा पैटर्न, पिछले वर्षों के प्रश्नपत्र और मॉडल टेस्ट सीरीज़ के 
+    माध्यम से तैयारी कराई जाती है। जो छात्र स्कॉलरशिप परीक्षा पास करते हैं, उन्हें फीस में 
+    भारी छूट दी जाती है। इसके अलावा, मेधावी छात्रों के लिए 100% स्कॉलरशिप की सुविधा 
+    भी है। क्लास 10 बैच का मुख्य उद्देश्य छात्रों को मैट्रिक परीक्षा में उच्च अंक दिलाना और 
+    उन्हें भविष्य की प्रतियोगी परीक्षाओं के लिए मजबूत आधार प्रदान करना है।
+  </p>
+</div>
+
+<div class="big-section">
+  <h2>Official Updates</h2>
+  <p>
+    📢 ताज़ा अपडेट: बिहार बोर्ड मैट्रिक और इंटर पंजीकरण प्रक्रिया शुरू हो चुकी है।  
+    सभी छात्र समय पर अपने फॉर्म भरें।  
+    <br><br>
+    🎓 AK Education Point जल्द ही नए बैच की शुरुआत कर रहा है।  
+    एडमिशन ओपन हैं और सीटें सीमित हैं।  
+    <br><br>
+    📝 स्कॉलरशिप परीक्षा की तिथि और एडमिट कार्ड डाउनलोड लिंक 
+    वेबसाइट पर अपडेट किए जाएंगे। सभी छात्रों को सलाह दी जाती है कि 
+    नियमित रूप से वेबसाइट चेक करते रहें।  
+  </p>
+</div>
+
+</body>
+</html>
